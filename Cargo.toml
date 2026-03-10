@@ -1,0 +1,10 @@
+[package]
+name = "rust-http-server-bench"
+version = "0.1.0"
+edition = "2024"
+
+[workspace]
+resolver = "2"
+members = ["actix-test", "axum-test", "hyper-test", "kurosabi-test"]
+
+[dependencies]
